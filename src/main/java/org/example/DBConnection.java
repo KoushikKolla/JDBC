@@ -9,7 +9,7 @@ public class DBConnection {
             return DriverManager.getConnection(
                     "jdbc:mysql://localhost:3306/company",
                     "root",
-                    "2004"
+                    "xxyyzz"
             );
         } catch (Exception e) {
             e.printStackTrace();
